@@ -90,7 +90,9 @@ Now the file is committed to the HEAD in local, but not in your remote repositor
 **Logs in one line with graphs**
 
 `$ git log --oneline --graph`
+
 `$ git log --pretty=oneline`
+
 `$ git log --graph --oneline --decorate --all`
 
 
