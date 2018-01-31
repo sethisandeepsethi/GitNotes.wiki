@@ -33,3 +33,16 @@ These are my notes regarding usage of Git for absolute beginner
 `$ git add -A .`
 
 (where the dot stands for the current directory and -A ensures even file deletions are included.)
+
+**Unstaging**
+
+You can unstage files by using the git reset command
+`$ git reset octofamily/octodog.txt`
+
+**Undo**
+Files can be changed back to how they were at the last commit by using the command: 
+`$ git checkout -- <target>`
+
+`$ git checkout -- octocat.txt`  (get rid of all the changes since the last commit for octocat.txt)
+Note space before and after -- . The -- simply promising the command line that there are no more options after the '--'
+
