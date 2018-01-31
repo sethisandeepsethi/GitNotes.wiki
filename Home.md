@@ -1,3 +1,4 @@
+
 These are my notes regarding usage of Git for absolute beginner
 
 ---------------------- BASICS ----------------------
@@ -45,4 +46,14 @@ Files can be changed back to how they were at the last commit by using the comma
 
 `$ git checkout -- octocat.txt`  (get rid of all the changes since the last commit for octocat.txt)
 Note space before and after -- . The -- simply promising the command line that there are no more options after the '--'
+
+
+**Removing all things**
+
+The git rm command which will not only remove the actual files from disk, but will also stage the removal of the files for us.
+`$ git rm '*.txt'`
+
+`$ git rm -r folder_to_delete `
+
+(This will recursively remove all folders and files from the given directory.)
 
