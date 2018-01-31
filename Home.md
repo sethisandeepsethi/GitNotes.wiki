@@ -58,3 +58,20 @@ The git rm command which will not only remove the actual files from disk, but wi
 
 (This will recursively remove all folders and files from the given directory.)
 
+**To see the changes about to be committed **
+
+`$ git diff --cached`
+
+Without `--cached`, git diff will show you any changes that you’ve made but not yet added to the index
+
+
+**Stashing**
+
+Sometimes when you go to pull you may have changes you don't want to commit just yet. One option you have, other than commiting, is to stash the changes. Use the command 
+
+`$ git stash 		`	to stash your changes,
+
+`$ git stash apply 		`to re-apply your changes after your pull.
+
+
+
