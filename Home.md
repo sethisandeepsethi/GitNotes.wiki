@@ -74,4 +74,27 @@ Sometimes when you go to pull you may have changes you don't want to commit just
 `$ git stash apply 		`to re-apply your changes after your pull.
 
 
+**To commit**
+
+`$ git commit `
+
+`$ git commit -am "Delete stuff" `
+
+(auto removes deleted files with the commit. No need to use git rm)
+
+`$ git commit -a ` Direct commit without add (only modified files)
+
+This will automatically detect any modified (but not new) files, add them to the index, and commit, all in one step.
+Now the file is committed to the HEAD in local, but not in your remote repository yet.
+
+**Logs in one line with graphs**
+
+`$ git log --oneline --graph`
+`$ git log --pretty=oneline`
+`$ git log --graph --oneline --decorate --all`
+
+
+**Commit viewer for Git**
+
+`$ gitk`
 
