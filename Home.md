@@ -51,6 +51,7 @@ Note space before and after -- . The -- simply promising the command line that t
 **Removing all things**
 
 The git rm command which will not only remove the actual files from disk, but will also stage the removal of the files for us.
+
 `$ git rm '*.txt'`
 
 `$ git rm -r folder_to_delete `
