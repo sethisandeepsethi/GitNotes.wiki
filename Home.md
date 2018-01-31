@@ -1,14 +1,20 @@
 These are my notes regarding usage of Git for absolute beginner
 
 ---------------------- BASICS ----------------------
+
 **Configuration**
+
 $ git config --global user.name "Your Name"
+
 $ git config --global user.email you@example.com
 
 **Adding a remote**
+
 $ git remote add origin https://github.com/user/repo.git
 
+
 **Verify new remote**
+
 $ git remote -v
 
 **Clone a repo**
