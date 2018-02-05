@@ -157,4 +157,39 @@ To drop all your local changes and commits, fetch the latest history from the se
 
 
 
+***
+
+
+---------------------- COLLABORATION ----------------------
+
+`master `is the default name for a starting branch when you run `git init`.
+`origin` is the default name for a remote when you run `git clone`. If you run `git clone -o booyah` instead, then you will have `booyah/master` as your default remote branch.
+
+
+**Specify a remote repo**
+
+If you have not cloned an existing repository and want to connect your repository to a remote server, you need to add it with
+
+`$ git remote add origin https://github.com/try-git/try_git.git`
+
+The remote repo is hosted at https://github.com/try-git/try_git.git with shorthand name `origin`
+
+
+**Pushing Remotely**
+
+To push your local changes (committed to HEAD) to remote repo with shorthand name origin repo (on GitHub).
+
+`$ git push origin master`
+
+The name of our remote is origin and the default local branch name is master. 
+
+Change master to whatever branch you want to push your changes to:
+`$ git push origin <branch>`
+
+**Pulling Remotely**
+
+The "pull" command performs two operations: it fetches changes from a remote branch, then merges them into the current branch.
+
+`$ git pull origin master`
+
 
