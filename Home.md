@@ -101,3 +101,60 @@ Now the file is committed to the HEAD in local, but not in your remote repositor
 `$ gitk`
 
 
+***
+
+---------------------- BRANCHES ----------------------
+
+**List of all existing branches**
+
+`$ git branch`
+
+The asterisk marks the branch you are currently on
+
+
+**Create a new branch**
+
+`$ git branch new_branch`
+
+**To switch to a new branch**
+
+`$ git checkout new_branch`
+
+`$ git checkout -b new_branch `(checkout and create a branch at the same time)
+
+
+**To merge changes made in new_branch into master**
+
+`$ git merge new_branch`
+
+Ensure that current branch is master
+
+
+**To see conflicts(if any)**
+`$ git diff`
+
+`$ git diff HEAD ` (diff of our most recent commit)
+
+`$ git diff --staged `(see the changes you just staged)
+
+
+**To delete a branch**
+
+`$ git branch -d experimental`
+
+This command ensures that the changes in the experimental branch are already in the current branch
+
+**To delete a branch discarding changes made**
+
+`$ git branch -D discard_branch`
+
+
+**To drop all local commits and fetch latest code**
+To drop all your local changes and commits, fetch the latest history from the server and point your local master branch at it like this
+`git fetch origin`
+
+`git reset --hard origin/master`
+
+
+
+
