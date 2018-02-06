@@ -87,6 +87,24 @@ Sometimes when you go to pull you may have changes you don't want to commit just
 This will automatically detect any modified (but not new) files, add them to the index, and commit, all in one step.
 Now the file is committed to the HEAD in local, but not in your remote repository yet.
 
+**To see conflicts(if any)**
+`$ git diff`
+
+`$ git diff HEAD ` (diff of our most recent commit)
+
+`$ git diff --staged `(see the changes you just staged)
+
+
+**To resolve conflict in favor of 'theirs' if u are already in conflicted state**
+
+`git checkout --theirs path/to/the/file`
+
+`git add path/to/the/file`
+
+`git commit`
+
+
+
 **Logs in one line with graphs**
 
 `$ git log --oneline --graph`
@@ -131,14 +149,6 @@ Ensure that current branch is master
 
 **To show which branches are ahead or behind**
 `$ git branch -v`
-
-
-**To see conflicts(if any)**
-`$ git diff`
-
-`$ git diff HEAD ` (diff of our most recent commit)
-
-`$ git diff --staged `(see the changes you just staged)
 
 
 **To delete a branch**
