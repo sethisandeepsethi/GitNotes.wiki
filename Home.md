@@ -87,6 +87,19 @@ Sometimes when you go to pull you may have changes you don't want to commit just
 This will automatically detect any modified (but not new) files, add them to the index, and commit, all in one step.
 Now the file is committed to the HEAD in local, but not in your remote repository yet.
 
+
+
+**To view unpushed Git commits**
+
+`git log origin/master..HEAD`   (Also try `git log origin/master..master`)
+
+You can also view the diff using the same syntax
+
+`git diff origin/master..HEAD`
+
+
+
+
 **To see conflicts(if any)**
 `$ git diff`
 
