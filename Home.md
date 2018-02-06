@@ -129,6 +129,9 @@ The asterisk marks the branch you are currently on
 
 Ensure that current branch is master
 
+**To show which branches are ahead or behind**
+`$ git branch -v`
+
 
 **To see conflicts(if any)**
 `$ git diff`
@@ -147,6 +150,10 @@ This command ensures that the changes in the experimental branch are already in 
 **To delete a branch discarding changes made**
 
 `$ git branch -D discard_branch`
+
+**To fetch the latest data from all remotes**
+
+`$ git fetch --all`
 
 
 **To drop all local commits and fetch latest code**
