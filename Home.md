@@ -151,6 +151,7 @@ This command ensures that the changes in the experimental branch are already in 
 
 **To drop all local commits and fetch latest code**
 To drop all your local changes and commits, fetch the latest history from the server and point your local master branch at it like this
+
 `git fetch origin`
 
 `git reset --hard origin/master`
