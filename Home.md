@@ -95,6 +95,7 @@ Now the file is committed to the HEAD in local, but not in your remote repositor
 `$ git diff --staged `(see the changes you just staged)
 
 
+
 **To resolve conflict in favor of 'theirs' if u are already in conflicted state**
 
 `git checkout --theirs path/to/the/file`
