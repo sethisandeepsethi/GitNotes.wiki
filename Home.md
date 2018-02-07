@@ -74,6 +74,7 @@ Sometimes when you go to pull you may have changes you don't want to commit just
 `$ git stash apply 		`to re-apply your changes after your pull.
 
 
+
 **To commit**
 
 `$ git commit `
@@ -89,6 +90,7 @@ Now the file is committed to the HEAD in local, but not in your remote repositor
 
 
 
+
 **To view unpushed Git commits**
 
 `git log origin/master..HEAD`   (Also try `git log origin/master..master`)
@@ -96,6 +98,7 @@ Now the file is committed to the HEAD in local, but not in your remote repositor
 You can also view the diff using the same syntax
 
 `git diff origin/master..HEAD`
+
 
 
 
@@ -109,6 +112,7 @@ You can also view the diff using the same syntax
 
 
 
+
 **To resolve conflict in favor of 'theirs' if u are already in conflicted state**
 
 `git checkout --theirs path/to/the/file`
@@ -116,6 +120,7 @@ You can also view the diff using the same syntax
 `git add path/to/the/file`
 
 `git commit`
+
 
 
 
