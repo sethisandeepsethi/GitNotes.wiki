@@ -1,3 +1,16 @@
+**Remove the last 8 characters of every line in Vim**
+
+Use `:%s/.\{6}$//` to literally delete 6 characters off the end of each line.
+
+`:` starts ex mode which lets you execute a command. 
+
+`%` is a range that specifies that this command should operate on the whole file. 
+
+`s` stands for substitute and is followed by a pattern and replace string in the format s/pattern/replacement/. 
+
+Our pattern in this case is `.\{6}$` which means match any character `(.)` exactly 6 times `(\{6})` followed by the end of the line `($)` and replace it with our replacement string, which is nothing. 
+
+
 **Search and replace**
 
 Vim provides the :s (substitute) command for search and replace
