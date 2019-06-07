@@ -1,3 +1,8 @@
+**Quit file without saving**
+
+`:q!`
+
+
 **Remove the last 8 characters of every line in Vim**
 
 Use `:%s/.\{6}$//` to literally delete 6 characters off the end of each line.
