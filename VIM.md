@@ -1,5 +1,7 @@
-Search and replace
+**Search and replace**
+
 Vim provides the :s (substitute) command for search and replace
+
 Search range:
 
 *  :s/foo/bar/g	Change each 'foo' to 'bar' in the current line.
