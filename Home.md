@@ -40,7 +40,7 @@ These are my notes regarding usage of Git for absolute beginner
 You can unstage files by using the git reset command
 `$ git reset octofamily/octodog.txt`
 
-**Undo**
+**Discarding local changes (permanently) to a file**
 
 Files can be changed back to how they were at the last commit (i.e. that is discarding local changes) by using the command: 
 `$ git checkout -- <target>`
@@ -48,6 +48,9 @@ Files can be changed back to how they were at the last commit (i.e. that is disc
 `$ git checkout -- octocat.txt`  (get rid of all the changes since the last commit for octocat.txt)
 Note space before and after -- . The -- simply promising the command line that there are no more options after the '--'
 
+**Discard all local changes to all files permanently**
+
+`git reset --hard`
 
 **Removing all things**
 
