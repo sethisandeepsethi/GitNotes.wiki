@@ -5,7 +5,7 @@
 
 **Remove the last 8 characters of every line in Vim**
 
-Use `:%s/.\{8}$//` to literally delete 6 characters off the end of each line.
+Use `:%s/.\{8}$//` to literally delete 8 characters off the end of each line.
 
 `:` starts ex mode which lets you execute a command. 
 
