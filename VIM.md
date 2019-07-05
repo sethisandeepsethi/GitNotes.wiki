@@ -13,7 +13,7 @@ Use `:%s/.\{8}$//` to literally delete 8 characters off the end of each line.
 
 `s` stands for substitute and is followed by a pattern and replace string in the format s/pattern/replacement/. 
 
-Our pattern in this case is `.\{8}$` which means match any character `(.)` exactly 8 times `(\{6})` followed by the end of the line `($)` and replace it with our replacement string, which is nothing. 
+Our pattern in this case is `.\{8}$` which means match any character `(.)` exactly 8 times `(\{8})` followed by the end of the line `($)` and replace it with our replacement string, which is nothing. 
 
 
 **Search and replace**
