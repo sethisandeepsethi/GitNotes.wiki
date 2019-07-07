@@ -78,8 +78,9 @@ Creates an ubuntu container with name my_container that executes `date` command 
 
 
 ### Port mapping
-`**docker run -p 8050:80 nginx**`
 
+**`docker run -p 8050:80 nginx`**
+For port mapping use _-p hostPort:ContainerPort_
 Creates a container of nginx server that runs in port 80 inside docker but is exposed to port 8050 in the host machine.
 So we can validate if the server is running properly using url http://localhost:8050/ in the host machine.
 
