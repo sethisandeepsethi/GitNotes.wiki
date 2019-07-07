@@ -6,9 +6,13 @@ This will remove:
         - all images without at least one container associated to them
         - all build cache
 
+
+
 **$ docker images**
 
  List all images present
+
+
 
 **$ docker run hello-world**
 
@@ -21,4 +25,19 @@ To generate this message, Docker took the following steps:
     executable that produces the output you are currently reading.
  4. The Docker daemon streamed that output to the Docker client, which sent it
     to your terminal.
+
+
+
+**$ docker ps**
+
+Shows currently running containers
+
+
+
+
+**$ docker ps -a**
+
+Shows all containers whether running or not
+
+
 
