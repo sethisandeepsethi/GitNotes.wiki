@@ -54,4 +54,6 @@ Shows all containers whether running or not
 Creates an ubuntu container with output terminal attached. The terminal is typically at the root directory. Note that if we enter any command in the terminal (like `pwd`, `date`, `ls -ltr` etc ) it won't show any output because the container is started with output only and not with any provision to take input. Press `Cntrl + C` to stop this container.
 
 
+**`docker run -it ubuntu`**
 
+Create Ubuntu container with input-output attached. The terminal can now be used as a normal shell.
