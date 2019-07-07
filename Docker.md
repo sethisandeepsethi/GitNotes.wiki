@@ -27,6 +27,12 @@ To generate this message, Docker took the following steps:
     to your terminal.
 
 
+**$ docker pull hello-world**
+
+Checks for updates in the already existing local image, if update found pulls it.
+If image not present locally pulls the latest one.
+
+
 
 **$ docker ps**
 
