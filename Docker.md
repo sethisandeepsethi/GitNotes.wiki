@@ -6,7 +6,7 @@ This will remove:
         - all images without at least one container associated to them
         - all build cache
 
-
+**`docker system prune -f`** Do not prompt for confirmation
 
 **`$ docker images`**
 
