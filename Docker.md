@@ -76,3 +76,6 @@ Creates an ubuntu container with name myContainerName
 
 Creates an ubuntu container with name my_container that executes `date` command as soon as its up
 
+
+### Port mapping
+`**docker run -p 8050:80 nginx**`
