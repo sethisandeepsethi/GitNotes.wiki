@@ -71,3 +71,7 @@ Stops container with specified container name
 **`docker run --name=myContainerName ubuntu`**
 
 Creates an ubuntu container with name myContainerName 
+
+**`docker run --entrypoint=date --name=my_container ubuntu`**
+Creates an ubuntu container with name my_container that executes `date` command as soon as its up
+
