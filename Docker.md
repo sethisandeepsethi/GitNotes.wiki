@@ -51,8 +51,9 @@ Shows all containers whether running or not
 -d option executes a container such that it returns the terminal immediately. It is mostly used with servers like Jenkins that keeps hold the terminal an we cannot run any other command in the same terminal. but using -d option the server container can run in the background and we can use the same terminal.
 
 
+**`docker run -t ubuntu`**
 
-
+Creates an ubuntu container with output terminal attached. The terminal is typically at the root directory. Note that if we enter any command in the terminal (like `pwd`) it won't show any output because the container is started with output only and not with any provision to take input
 
 
 
