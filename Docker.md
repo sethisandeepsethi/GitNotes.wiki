@@ -46,4 +46,13 @@ Shows currently running containers
 Shows all containers whether running or not
 
 
+**$ docker run -d hello-world**
+
+-d option executes a container such that it returns the terminal immediately. It is mostly used with servers like Jenkins that keeps hold the terminal an we cannot run any other command in the same terminal. but using -d option the server container can run in the background and we can use the same terminal.
+
+
+
+
+
+
 
