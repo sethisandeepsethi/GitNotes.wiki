@@ -10,6 +10,8 @@ This will remove:
 
 **`docker system prune -f`** Do not prompt for confirmation
 
+`-f` option will only remove stopped container
+
 **`$ docker images`**
 
  List all images present
