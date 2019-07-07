@@ -58,8 +58,11 @@ Creates an ubuntu container with output terminal attached. The terminal is typic
 
 Create Ubuntu container with input-output attached. The terminal can now be used as a normal shell.
 
-**`docker stop _containerID_`**
+**`docker stop containerID`**
+
+Stops container with specified container ID
+
 
 **`docker stop containerName`**
 
-Stops the specific container
+Stops container with specified container name
