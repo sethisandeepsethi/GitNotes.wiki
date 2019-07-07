@@ -1,4 +1,4 @@
-**$ docker system prune -a**
+**`$ docker system prune -a`**
 
 This will remove:
         - all stopped containers
@@ -8,13 +8,13 @@ This will remove:
 
 
 
-**$ docker images**
+**`$ docker images`**
 
  List all images present
 
 
 
-**$ docker run hello-world**
+**`$ docker run hello-world`**
 
 This message shows that your installation appears to be working correctly.
 
@@ -27,26 +27,24 @@ To generate this message, Docker took the following steps:
     to your terminal.
 
 
-**$ docker pull hello-world**
+**`$ docker pull hello-world`**
 
 Checks for updates in the already existing local image, if update found pulls it.
 If image not present locally pulls the latest one.
 
 
 
-**$ docker ps**
+**`$ docker ps`**
 
 Shows currently running containers
 
 
-
-
-**$ docker ps -a**
+**`$ docker ps -a`**
 
 Shows all containers whether running or not
 
 
-**$ docker run -d hello-world**
+**`$ docker run -d hello-world`**
 
 -d option executes a container such that it returns the terminal immediately. It is mostly used with servers like Jenkins that keeps hold the terminal an we cannot run any other command in the same terminal. but using -d option the server container can run in the background and we can use the same terminal.
 
