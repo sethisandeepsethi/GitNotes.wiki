@@ -66,3 +66,8 @@ Stops container with specified container ID
 **`docker stop containerName`**
 
 Stops container with specified container name
+
+
+**`docker run --name=myContainerName ubuntu`**
+
+Creates an ubuntu container with name myContainerName 
