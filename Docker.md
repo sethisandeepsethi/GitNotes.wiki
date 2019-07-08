@@ -124,3 +124,10 @@ The server nginx registered to my-network with container name my-server
 **`docker run -it -network=my-network ubuntu`**
 
 Here ubuntu container is registered with my-network and executing in interactive mode so that we can try commands like `ping my-server`, `wget my-server`
+
+
+## Dockerfile
+
+`**FROM** image` //Image used as base image, very first command in dockerfile.
+
+
