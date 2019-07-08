@@ -101,6 +101,7 @@ It wont hold the terminal due to `-d` option.
 For volume mapping use _-v host-directory:container-directory_ 
 
 **`docker run -it -v C:\Users\sandeep\DockerFiles:/usr/home/sandeepsDocker ubuntu`**
-Shared derive access might be needed in Windows
+
+Shared drive access might be needed in Windows
 
 
