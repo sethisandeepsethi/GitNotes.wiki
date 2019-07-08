@@ -102,6 +102,6 @@ For volume mapping use _-v host-directory:container-directory_
 
 **`docker run -it -v C:\Users\sandeep\DockerFiles:/usr/home/sandeepsDocker ubuntu`**
 
-Shared drive access might be needed in Windows
+This will create a directory /usr/home/sandeepsDocker inside the container. If we create a file inside this container (say using `echo "Some random text" > ReadMe.txt` ), the file would also be available in the host directory. Shared drive access might be needed in Windows
 
 
