@@ -128,7 +128,7 @@ Here ubuntu container is registered with my-network and executing in interactive
 
 ## Dockerfile
 
-It is a file used to create a new image from some base image. It also specified some other attributes of the new image as mentioned below:
+It is a file used to create a new image from some base image. Its name must be Dockerfile. It also specified some other attributes of the new image as mentioned below:
 
 `FROM image` //Image used as base image, very first command in dockerfile.
 
@@ -145,5 +145,12 @@ It is a file used to create a new image from some base image. It also specified 
 `ENTRYPOINT date` //Command to be executed once a container is created from this image
 
 `#Comments`  //Commenting a line
+
+
+### Building image from Dockerfile
+
+**`docker build -t=my-dockerhub-id/image-name`**
+
+Build a Docker image with name my-dockerhub-id/image-name
 
 
