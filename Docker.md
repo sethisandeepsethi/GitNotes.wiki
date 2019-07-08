@@ -149,8 +149,10 @@ It is a file used to create a new image from some base image. Its name must be D
 
 ### Building image from Dockerfile
 
-**`docker build -t=my-dockerhub-id/image-name`**
+Navigate to the directory that contains Dockerfile
 
-Build a Docker image with name my-dockerhub-id/image-name
+**`docker build -t=my-dockerhub-id/image-name .`**
+
+Builds a Docker image with name my-dockerhub-id/image-name. The dot at the end signifies that location of Dockerfile is current directory.
 
 
