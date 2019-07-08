@@ -128,6 +128,22 @@ Here ubuntu container is registered with my-network and executing in interactive
 
 ## Dockerfile
 
+It is a file used to create a new image from some base image. It also specified some other attributes of the new image as mentioned below:
+
 `FROM image` //Image used as base image, very first command in dockerfile.
+
+`ADD /my/host/Test.java /my/image/Test.java` //Adds files from host to image
+
+`RUN apt-get install java` //Runs any given command - useful to install softwares, creating directories etc
+
+`ENV JAVA_HOME=/home/path` //Sets environment variable in the image
+
+`WORKDIR /home/usr/any/path` //Sets a default working directory. We should avoid root directory
+
+`EXPOSE 8050` //Exposes a port of your application
+
+`ENTRYPOINT date` //Command to be executed once a container is created from this image
+
+#Comments  //Commenting a line
 
 
