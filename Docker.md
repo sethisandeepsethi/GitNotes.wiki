@@ -141,9 +141,7 @@ It is a file used to create a new image from some base image. It also specified 
 `WORKDIR /home/usr/any/path` //Sets a default working directory. We should avoid root directory
 
 `EXPOSE 8050` //Exposes a port of your application
-
 `ENTRYPOINT date` //Command to be executed once a container is created from this image
-
-#Comments  //Commenting a line
+`#Comments`  //Commenting a line
 
 
