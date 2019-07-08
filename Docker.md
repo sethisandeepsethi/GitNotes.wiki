@@ -109,3 +109,18 @@ For volume mapping use _-v host-directory:container-directory_
 This will create a directory /usr/home/sandeepsDocker inside the container. If we create a file inside this container (say using `echo "Some random text" > ReadMe.txt` ), the file would also be available in the host directory. Also, if we add any file in host directory that would be available in the mapped container directory. Shared drive access might be needed in Windows
 
 
+### Creating Network
+
+**`docker network create my-network`**
+
+Here my-network is name of the network created.
+
+
+**`docker run -d --network=my-network --name=my-server nginx`**
+
+The server nginx registered to my-network with container name my-server
+
+
+**`docker run -it -network=my-network ubuntu`**
+
+Here ubuntu container is registered with my-network and executing in interactive mode so that we can try commands like `ping my-server`, `wget my-server`
