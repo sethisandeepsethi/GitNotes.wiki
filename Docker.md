@@ -128,6 +128,6 @@ Here ubuntu container is registered with my-network and executing in interactive
 
 ## Dockerfile
 
-`**FROM** image` //Image used as base image, very first command in dockerfile.
+`FROM image` //Image used as base image, very first command in dockerfile.
 
 
