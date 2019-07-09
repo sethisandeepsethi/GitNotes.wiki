@@ -155,4 +155,5 @@ Navigate to the directory that contains Dockerfile
 
 Builds a Docker image with name my-dockerhub-id/image-name. The dot at the end signifies that location of Dockerfile is current directory.
 
-
+**NOTES:**
+1. Its recommended that while creating image from Dockerfile, in host machine navigate to the directory that contains Dockerfile.
