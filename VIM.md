@@ -1,3 +1,12 @@
+**Undo recent changes**
+
+From normal mode use the undo command:
+
+`u:` undo last change (can be repeated to undo preceding commands)
+
+`Ctrl-r:` Redo changes which were undone (undo the undos).
+
+
 **How to Save a File in Vim**
 1. Press 'i' to Insert Mode in Vim Editor. 
 1. Modify the file, 
