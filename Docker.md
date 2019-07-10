@@ -72,6 +72,11 @@ Stops container with specified container ID
 Stops container with specified container name
 
 
+**`docker logs containerName`**
+
+Displays container output in console
+
+
 **`docker rm containerName`**
 
 Even after the container is stopped it is still listed in table of `docker ps -a`. Using the `rm` command the container can be removed from the table also.
