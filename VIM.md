@@ -1,3 +1,12 @@
+**Copy all text in a file to the system clipboard **
+
+type `ggVG"*y`. 
+
+`gg` goes to the top of the file.` V `enters visual mode by lines.` G `goes to the end of the file.` y `yanks (copies) the text but not to the clipboard.`" `allows you to access registers. For example `"a `provides access to register a.
+The` * `is the system clipboard so` "* `provides access to the system keyboard. Therefore,` "*y `yanks into the system clipboard.
+
+
+
 **Move all lines matching a pattern to end of file.**
 
 `:g/pattern/m$`
