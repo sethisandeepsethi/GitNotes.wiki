@@ -1,3 +1,12 @@
+**How to search in VIM**
+
+1. How to search in VIM
+2. type /
+3. type search term e.g. "var"
+4. press enter
+5. for next instance press n (for previous N)
+
+
 **Show line numbers**
 
 `:set number`
