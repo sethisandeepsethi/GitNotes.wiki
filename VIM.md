@@ -1,3 +1,14 @@
+**Count number of matches of a pattern**
+
+To count the number of matches of a pattern, use the substitute command with the n flag. 
+
+`:%s/pattern//gn` - shows the number of times that pattern matches text in the current buffer:
+
+`:%s/pattern//n` - Omit g to display the number of lines where the pattern matches:
+
+
+
+
 **Undo recent changes**
 
 From normal mode use the undo command:
