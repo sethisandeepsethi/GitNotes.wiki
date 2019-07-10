@@ -173,9 +173,9 @@ _Dockerfile:_
 
 > ENV PATH=$PATH:/usr/lib/jvm/java-1.8-openjdk/bin
 
-> ENTRYPOINT javac Test.java && java Test $VAR
+> ENTRYPOINT javac Test.java && java Test **$VAR**
 
-
+Here `$VAR` is runtime parameter that can be passed while running the container out of image. The program Test.java should be written in a way to handle it.
 
 
 **NOTES:**
