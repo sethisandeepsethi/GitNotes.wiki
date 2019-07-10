@@ -189,3 +189,15 @@ The modifier `-e variable-name=variable-value` is used to pass runtime parameter
 1. Its recommended that while creating image from Dockerfile, in host machine navigate to the directory that contains Dockerfile.
 2. Typically before providing any command it is better to set working directory other than root. In this case container of the image would be at the working directory if opened in interactive mode.
 3. If image is created with some entry point in Dockerfile and if we want to inspect its container using `-it` command then mush override its entry point using `--entrypoint=/bin/sh` . Example: `docker run -it --entrypoint=/bin/sh sethisandeepsethi/hello-world-date`
+
+## Pushing an local image to Docker Hub
+
+**`docker login`** 
+
+Logs into docker hub account
+
+**`docker push my-docker-id/local-image-name:tag-v0.1`**
+
+Pushes the local image to dockerhub after user logs in. Here tag is optional. By default it is latest
+
+
