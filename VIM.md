@@ -1,3 +1,9 @@
+**Move all lines matching a pattern to end of file.**
+
+`:g/pattern/m$`
+
+
+
 **Delete all lines containing a pattern**
 
 The ex command g is very useful for acting on lines that match a pattern. You can use it with the d command, to delete all lines that contain a particular pattern, or all lines that do not contain a pattern.
