@@ -1,3 +1,11 @@
+**How to Save a File in Vim**
+1. Press 'i' to Insert Mode in Vim Editor. 
+1. Modify the file, 
+1. press [Esc] shift to the command mode 
+1. press :w 
+1. hit [Enter]
+
+
 **How to search in VIM**
 
 1. How to search in VIM
