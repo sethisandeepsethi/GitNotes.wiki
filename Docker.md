@@ -177,6 +177,17 @@ _Dockerfile:_
 
 Here `$VAR` is runtime parameter that can be passed while running the container out of image. The program Test.java should be written in a way to handle it.
 
+_Creating image from this Dockerfile:_
+
+`docker build -t=my-docker-id/image-name .`
+
+
+_Passing runtime parameter while creating container:_
+
+**`docker run -e VAR=5 my-docker-id/image-name`**
+
+The modifier `-e variable-name=variable-value` is used to pass runtime parameter to the container.
+
 
 **NOTES:**
 1. Its recommended that while creating image from Dockerfile, in host machine navigate to the directory that contains Dockerfile.
