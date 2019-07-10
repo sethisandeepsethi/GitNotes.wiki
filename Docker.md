@@ -164,11 +164,17 @@ Now the image can run as a container using following command:
 _Dockerfile:_
 
 > FROM alpine
+
 > RUN apk add openjdk8
+
 > WORKDIR /home/sandeep/
+
 > ADD Test.java Test.java
+
 > ENV PATH=$PATH:/usr/lib/jvm/java-1.8-openjdk/bin
+
 > ENTRYPOINT javac Test.java && java Test $VAR
+
 
 
 
