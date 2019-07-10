@@ -155,9 +155,24 @@ Navigate to the directory that contains Dockerfile
 
 Builds a Docker image with name my-dockerhub-id/image-name. The dot at the end signifies that location of Dockerfile is current directory.
 
+Now the image can run as a container using following command:
+
+**`docker run my-dockerhub-id/image-name`**
+
+**Example: creating a parameterized image using Dockerfile**
+
+_Dockerfile:_
+
+> FROM alpine
+> RUN apk add openjdk8
+> WORKDIR /home/sandeep/
+> ADD Test.java Test.java
+> ENV PATH=$PATH:/usr/lib/jvm/java-1.8-openjdk/bin
+> ENTRYPOINT javac Test.java && java Test $VAR
+
+
+
 **NOTES:**
 1. Its recommended that while creating image from Dockerfile, in host machine navigate to the directory that contains Dockerfile.
 2. Typically before providing any command it is better to set working directory other than root. In this case container of the image would be at the working directory if opened in interactive mode.
-3. If image is created with some entry point in Dockerfile and if we want to inspect its container using `-it` command then mush override its entry point using `--entrypoint=/bin/sh`
-
-Example: `docker run -it --entrypoint=/bin/sh sethisandeepsethi/hello-world-date`
+3. If image is created with some entry point in Dockerfile and if we want to inspect its container using `-it` command then mush override its entry point using `--entrypoint=/bin/sh` . Example: `docker run -it --entrypoint=/bin/sh sethisandeepsethi/hello-world-date`
