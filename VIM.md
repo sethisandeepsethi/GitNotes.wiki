@@ -1,3 +1,7 @@
+**Show line numbers**
+`:set number`
+
+
 **Quit file without saving**
 
 `:q!`
