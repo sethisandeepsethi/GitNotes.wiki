@@ -1,4 +1,18 @@
-**Copy all text in a file to the system clipboard **
+
+
+
+
+
+**Insert <something> before each line**
+
+`:14,20s/^/#/`
+
+Inserts a '#' character at the start of lines 14-20
+
+(note that the '^' character is a special search character for the start of line):
+
+
+**Copy all text in a file to the system clipboard**
 
 type **`ggVG"*y`**
 
