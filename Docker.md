@@ -81,6 +81,10 @@ Displays container output in console
 
 Even after the container is stopped it is still listed in table of `docker ps -a`. Using the `rm` command the container can be removed from the table also.
 
+**`docker rmi imageName`**
+
+Deletes an image
+
 **`docker run --name=myContainerName ubuntu`**
 
 Creates an ubuntu container with name myContainerName 
