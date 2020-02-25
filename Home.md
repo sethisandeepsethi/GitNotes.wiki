@@ -40,6 +40,8 @@ These are my notes regarding usage of Git for absolute beginner
 You can unstage files by using the git reset command
 `$ git reset octofamily/octodog.txt`
 
+Also see [Various ways to remove local Git changes](https://stackoverflow.com/questions/22620393/various-ways-to-remove-local-git-changes)
+
 **Discarding local changes (permanently) to a file**
 
 Files can be changed back to how they were at the last commit (i.e. that is discarding local changes) by using the command: 
