@@ -128,6 +128,19 @@ You can also view the diff using the same syntax
 `git commit`
 
 
+**Above process in case of all files**
+
+`git checkout --theirs . `
+
+`git add . `
+
+`git commit`
+
+
+**To abort merge process and return the branch to the state before the merge began**
+
+`git merge --abort`
+
 
 
 **Logs in one line with graphs**
