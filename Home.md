@@ -96,7 +96,6 @@ Now the file is committed to the HEAD in local, but not in your remote repositor
 
 
 
-
 **To view unpushed Git commits**
 
 `git log origin/master..HEAD`   (Also try `git log origin/master..master`)
