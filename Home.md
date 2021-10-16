@@ -108,7 +108,6 @@ You can also view the diff using the same syntax
 
 
 
-
 **To see conflicts(if any)**
 `$ git diff`
 
@@ -137,6 +136,7 @@ You can also view the diff using the same syntax
 `git commit`
 
 
+
 **To abort merge process and return the branch to the state before the merge began**
 
 `git merge --abort`
@@ -150,6 +150,19 @@ You can also view the diff using the same syntax
 `$ git log --pretty=oneline`
 
 `$ git log --graph --oneline --decorate --all`
+
+
+
+**List of Git commits not pushed to origin yet**
+
+`$ git log origin/develop..develop`
+
+
+**List of Git commits that are in origin's develop but not pulled in local develop yet**
+
+`$ git log develop..origin/develop`
+
+
 
 
 **Commit viewer for Git**
