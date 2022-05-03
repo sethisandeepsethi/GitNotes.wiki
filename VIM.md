@@ -1,8 +1,4 @@
 
-
-
-
-
 **Insert <something> before each line**
 
 `:14,20s/^/#/`
@@ -133,7 +129,7 @@ Search range:
 *  :g/^baz/s/foo/bar/g	Change each 'foo' to 'bar' in each line starting with 'baz'.
 
 
-**To cut-and-paste or copy-and-paste:**
+ cut-and-paste or copy-and-paste:**
 
 1. Position the cursor at the beginning of the text you want to cut/copy.
 1. Press v to begin character-based visual selection, or V to select whole lines, or Ctrl-v or Ctrl-q to select a block.
